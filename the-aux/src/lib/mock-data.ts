@@ -144,9 +144,9 @@ export const mockUsers: MockUser[] = [
     ratings: 567,
     reviews: 123,
     nowPlaying: {
-      song: "Strobe",
-      artist: "deadmau5",
-      albumArt: albumCovers[1],
+      song: "Opus",
+      artist: "Eric Prydz",
+      albumArt: "https://picsum.photos/seed/opus/300/300",
     },
   },
   {
@@ -373,6 +373,19 @@ export const mockSongs: MockSong[] = [
     totalRatings: 3890,
     releaseDate: "2013-06-18",
   },
+  {
+    id: "s13",
+    title: "Opus",
+    artist: "Eric Prydz",
+    album: "Opus",
+    albumArt: "https://picsum.photos/seed/opus/300/300",
+    duration: 558,
+    genres: ["Electronic", "Progressive House"],
+    vibes: ["euphoric", "transcendent", "late night drive"],
+    avgRating: 4.9,
+    totalRatings: 6543,
+    releaseDate: "2014-10-17",
+  },
 ];
 
 export const vibeOptions = [
@@ -508,7 +521,7 @@ export const mockFeedItems: MockFeedItem[] = [
     user: mockUsers[1],
     timestamp: new Date(Date.now() - 600000),
     content: {
-      song: mockSongs[1],
+      song: mockSongs[12],
     },
     reactions: [
       { emoji: "🎧", count: 5 },
@@ -563,6 +576,16 @@ export const mockWars: MockWar[] = [
     endsAt: new Date(Date.now() + 43200000),
     totalVotes: 1346,
   },
+  {
+    id: "w4",
+    songA: mockSongs[12],
+    songB: mockSongs[1],
+    votesA: 743,
+    votesB: 612,
+    creator: mockUsers[1],
+    endsAt: new Date(Date.now() + 86400000),
+    totalVotes: 1355,
+  },
 ];
 
 export const mockLists: MockList[] = [
@@ -611,7 +634,7 @@ export const mockCircles: MockCircle[] = [
     vibe: "electronic music enthusiasts only, no top 40 allowed",
     members: [mockUsers[1], mockUsers[5]],
     maxMembers: 8,
-    currentPick: mockSongs[1],
+    currentPick: mockSongs[12],
     nextPickDate: new Date(Date.now() + 172800000),
   },
 ];
